@@ -4,7 +4,8 @@ QA engineer working on web, mobile and API test automation for e-commerce.
 I like tests that fail for the right reason, and bug reports a developer can act on.
 
 **[Portfolio](https://thirathip.github.io)** ·
-**[Live test report](https://thirathip.github.io/playwright-e2e-demo/)**
+**[Live test report](https://thirathip.github.io/playwright-e2e-demo/)** ·
+**[thirathip.ns@gmail.com](mailto:thirathip.ns@gmail.com)**
 
 ### Start here
 
