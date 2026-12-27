@@ -40,6 +40,13 @@ accessibility tests in three browsers, run in GitHub Actions.
 
 [Read the full bug reports](https://github.com/Thirathip/playwright-e2e-demo/blob/main/docs/BUGS.md)
 
+## 19 of 24 products crash the app
+
+From **[appium-mobile-demo](https://github.com/Thirathip/appium-mobile-demo)**: Android tests in Appium on a public practice
+app. A test that always opens the first product never sees the crash.
+
+[Read all six bug reports](https://github.com/Thirathip/appium-mobile-demo/blob/main/docs/BUGS.md)
+
 ## What I work with
 
 | Area | Tools |
@@ -51,4 +58,4 @@ accessibility tests in three browsers, run in GitHub Actions.
 
 Certified: ISTQB CTFL v4.0
 
-<sub>The demos run on public practice sites. No employer code or data.</sub>
+<sub>The demos run on public practice sites and apps. No employer code or data.</sub>
